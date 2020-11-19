@@ -9,6 +9,7 @@ ES7 React VSCode extention, om meteen objecten te creeren in nieuwe bestanden.
 * variables gebruik je in de jsx met { } 
 * Een component kun je aanroepen door een html tag met de naam hiervan ```<Todolist />``` 
 * Je kunt in javascript maar 1 item returnen. Om meerdere elementen te returnen kun je deze in een leeg html element wrappen.
+* je kunt styling doorgeven door een javascript object mee te geven aan het element ```<h1 style={mystyle}```, mystyle is hier een object met properties en values. de properties moeten als camelCase geschreven worden. Ook kun je een extern App.css bestand aanmaken, en deze importeren in je app.js ```import './App.css'``` 
 * Probs kun je meegeven aan de app call, op eenzelfde manier als een html attribute, deze kun je in app raadplegen door deze als parameter mee te geven.
 ```js
 <Todolist todos={todos} toggleTodo={toggleTodo} />
