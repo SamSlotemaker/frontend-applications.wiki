@@ -26,3 +26,17 @@ return {unreadMessages.length > 0 &&
       }
 ```
 Als unreaadMessages.lenght hier niet groter is dan 0, is het volledige statement false. 
+Om een voorbeeld te geven in mijn eigen test app:
+
+```js 
+return (
+        <div>
+            <label>
+                <input type='checkbox' checked={todo.complete} onChange={handleTodoClick} />
+                {todo.name}
+            </label>
+            {todo.complete && <h2>Deze todo is compleet</h2>}
+        </div>
+    )
+```
+Wanneer de todo afgevinkt is, is todo.complete true, doordat todo.complete true is zal de inline If  ook true zijn, en wordt de h2 gerendeert op de pagina.
