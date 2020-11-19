@@ -1,5 +1,5 @@
 ## Hooks
-`What is a Hook? A Hook is a special function that lets you “hook into” React features.`
+"A Hook is a special function that lets you “hook into” React features."
 
 ### useSate()
 React gebruikt states, die je kunt importeren met { useState } uit react. Hiermee importeer je useState(). Wanneer de state verandeerd, rendered de applicatie opnieuw
