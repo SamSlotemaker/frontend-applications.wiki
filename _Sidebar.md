@@ -12,5 +12,5 @@
 * [**Introductie en About**](https://github.com/SamSlotemaker/frontend-applications/wiki/Introductie-en-About)
 * [**D3 en React**](https://github.com/SamSlotemaker/frontend-applications/wiki/D3-en-React)
 * [**Steden combineren met barcharts**](https://github.com/SamSlotemaker/frontend-applications/wiki/Steden-combineren-met-barcharts)
-* [**Components combineren**](https://github.com/SamSlotemaker/frontend-applications/wiki/D3-en-React)
-* [**Extra informatie bieden**](https://github.com/SamSlotemaker/frontend-applications/wiki/D3-en-React)
+* [**Components combineren**](https://github.com/SamSlotemaker/frontend-applications/wiki/Components-combineren)
+* [**Styling**](https://github.com/SamSlotemaker/frontend-applications/wiki/Styling)
