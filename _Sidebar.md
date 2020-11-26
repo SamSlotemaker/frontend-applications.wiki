@@ -1,4 +1,5 @@
 ## 🚀 React
+* [**Waarom react?**](https://github.com/SamSlotemaker/frontend-applications/wiki/Waarom-react%3F)
 * [**Basics**](https://github.com/SamSlotemaker/frontend-applications/wiki/React-basics)
 * [**Hooks**](https://github.com/SamSlotemaker/frontend-applications/wiki/Hooks)
 * [**Hooks VS Classes**](https://github.com/SamSlotemaker/frontend-applications/wiki/Hooks-vs-Classes)
