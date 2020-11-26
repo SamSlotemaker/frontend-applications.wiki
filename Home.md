@@ -2,7 +2,7 @@ Welkom bij de Frontend Applications wiki.
 Hierin beschrijf ik mijn proces en maak ik aantekeningen van de theorie die ik gaandeweg leer.
 Het doel is het bouwen van een verhalende applicatie met het gebruik van een frontend framework, in mijn geval: React
 
-![voorbeeld applicatie](../../datavis/frontend-applicationGIF.gif)
+![frontend-applicationGIF](https://user-images.githubusercontent.com/60625329/100396844-0cc54c00-3047-11eb-88c0-dc59dca76b6c.gif)
 
 ## Favoriete components
 ```js
